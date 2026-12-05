@@ -1,0 +1,12 @@
+{
+  "health": {
+    "ok": "الخدمة تعمل بشكل سليم"
+  },
+  "errors": {
+    "not_found": "العنصر غير موجود",
+    "validation_failed": "فشل التحقق من البيانات",
+    "unauthenticated": "يجب تسجيل الدخول للمتابعة",
+    "unauthorized": "غير مصرح لك بتنفيذ هذا الإجراء",
+    "internal_server_error": "حدث خطأ داخلي في الخادم"
+  }
+}

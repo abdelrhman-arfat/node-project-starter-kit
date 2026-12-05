@@ -1,0 +1,12 @@
+{
+  "health": {
+    "ok": "Service is healthy"
+  },
+  "errors": {
+    "not_found": "Resource not found",
+    "validation_failed": "Validation failed",
+    "unauthenticated": "Authentication required",
+    "unauthorized": "You are not authorized to perform this action",
+    "internal_server_error": "Internal server error"
+  }
+}

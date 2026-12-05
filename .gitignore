@@ -1,0 +1,13 @@
+node_modules
+.env
+dist
+coverage
+*.log
+storage/upload/*
+storage/private/*
+storage/cache/*
+storage/logs/*
+storage/temporary/*
+testing-error/*
+
+._*
